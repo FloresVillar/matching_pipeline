@@ -1,0 +1,11 @@
+services:
+  pipeline:
+    build: .
+    container_name: matching_pipeline
+    env_file:
+      - .env
+    volumes:
+      - ./src:/app/src
+    working_dir: /app
+    tty: true
+    stdin_open: true

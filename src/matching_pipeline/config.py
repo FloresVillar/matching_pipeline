@@ -1,0 +1,9 @@
+import os
+
+FAISS_INDEX_PATH = os.environ.get("MATCH_FAISS_PATH", "/tmp/erp_faiss_index")
+
+SEARCH_TOP_K = 15
+REASON_TOP_K = 5
+
+HIGH_CONFIDENCE_THRESHOLD = 0.85
+LOW_CONFIDENCE_THRESHOLD = 0.50
